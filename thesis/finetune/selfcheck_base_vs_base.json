@@ -1,0 +1,72 @@
+{
+ "test_plates": 1739,
+ "model": "cct_xs_v2_global.onnx",
+ "conditions": {
+  "clean": {
+   "base": 0.9867740080506038,
+   "ours": 0.9867740080506038,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  },
+  "blur 3%": {
+   "base": 0.9838987924094307,
+   "ours": 0.9838987924094307,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  },
+  "blur 5%": {
+   "base": 0.6584243818286372,
+   "ours": 0.6584243818286372,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  },
+  "width 64px": {
+   "base": 0.9810235767682576,
+   "ours": 0.9810235767682576,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  },
+  "width 48px": {
+   "base": 0.8142610695802185,
+   "ours": 0.8142610695802185,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  },
+  "rotate 5": {
+   "base": 0.9700977573317999,
+   "ours": 0.9700977573317999,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  },
+  "rotate 10": {
+   "base": 0.7337550316273721,
+   "ours": 0.7337550316273721,
+   "only_ours_right": 0,
+   "only_base_right": 0,
+   "mcnemar_p": 1.0
+  }
+ },
+ "mean": {
+  "base": 0.8754620882280457,
+  "ours": 0.8754620882280457
+ },
+ "ms_per_plate_pc": {
+  "base": 1.518181333328054,
+  "ours": 1.5426026666682446
+ },
+ "rule": {
+  "tau_5": 0.98298115,
+  "own_test": 0.8994515539305301,
+  "leak_test": 0.053591536079572115,
+  "readings": 12173,
+  "exact_pct": 0.8754620882280457,
+  "plain_tolerance_pct": 0.9653331142692845,
+  "gated_pct": 0.9562967222541691
+ }
+}

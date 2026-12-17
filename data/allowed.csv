@@ -1,0 +1,10 @@
+plate,note
+# Test list: some plates from samples/ua_benchmark are here (green), others are not (red).
+AI5255EI,test car 1
+AT6883CM,test car 2
+BX0578CE,test car 3
+BC3496HC,test car 4
+AE1077CO,test car 5
+AB0680EA,test car 6
+AC4921CB,test car 7
+АХ2756ЕК,test car 8 (written in Cyrillic on purpose)

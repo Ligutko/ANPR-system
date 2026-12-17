@@ -1,0 +1,253 @@
+{
+ "plates": {
+  "val": 1615,
+  "test": 1739
+ },
+ "models": {
+  "cct-xs-v2-global-model": {
+   "clean": {
+    "n": 1739,
+    "exact": 1716,
+    "one_off": 17
+   },
+   "blur 3%": {
+    "n": 1739,
+    "exact": 1711,
+    "one_off": 20
+   },
+   "blur 5%": {
+    "n": 1739,
+    "exact": 1145,
+    "one_off": 348
+   },
+   "width 64px": {
+    "n": 1739,
+    "exact": 1706,
+    "one_off": 25
+   },
+   "width 48px": {
+    "n": 1739,
+    "exact": 1416,
+    "one_off": 222
+   },
+   "rotate 5": {
+    "n": 1739,
+    "exact": 1687,
+    "one_off": 44
+   },
+   "rotate 10": {
+    "n": 1739,
+    "exact": 1276,
+    "one_off": 418
+   }
+  },
+  "cct-s-v2-global-model": {
+   "clean": {
+    "n": 1739,
+    "exact": 1725,
+    "one_off": 10
+   },
+   "blur 3%": {
+    "n": 1739,
+    "exact": 1730,
+    "one_off": 4
+   },
+   "blur 5%": {
+    "n": 1739,
+    "exact": 1480,
+    "one_off": 195
+   },
+   "width 64px": {
+    "n": 1739,
+    "exact": 1718,
+    "one_off": 16
+   },
+   "width 48px": {
+    "n": 1739,
+    "exact": 1515,
+    "one_off": 161
+   },
+   "rotate 5": {
+    "n": 1739,
+    "exact": 1725,
+    "one_off": 11
+   },
+   "rotate 10": {
+    "n": 1739,
+    "exact": 1454,
+    "one_off": 260
+   }
+  },
+  "global-plates-mobile-vit-v2-model": {
+   "clean": {
+    "n": 1739,
+    "exact": 1722,
+    "one_off": 9
+   },
+   "blur 3%": {
+    "n": 1739,
+    "exact": 1715,
+    "one_off": 12
+   },
+   "blur 5%": {
+    "n": 1739,
+    "exact": 1209,
+    "one_off": 326
+   },
+   "width 64px": {
+    "n": 1739,
+    "exact": 1706,
+    "one_off": 21
+   },
+   "width 48px": {
+    "n": 1739,
+    "exact": 1464,
+    "one_off": 142
+   },
+   "rotate 5": {
+    "n": 1739,
+    "exact": 1716,
+    "one_off": 16
+   },
+   "rotate 10": {
+    "n": 1739,
+    "exact": 1521,
+    "one_off": 188
+   }
+  },
+  "european-plates-mobile-vit-v2-model": {
+   "clean": {
+    "n": 1739,
+    "exact": 1694,
+    "one_off": 41
+   },
+   "blur 3%": {
+    "n": 1739,
+    "exact": 1685,
+    "one_off": 45
+   },
+   "blur 5%": {
+    "n": 1739,
+    "exact": 1194,
+    "one_off": 354
+   },
+   "width 64px": {
+    "n": 1739,
+    "exact": 1682,
+    "one_off": 45
+   },
+   "width 48px": {
+    "n": 1739,
+    "exact": 1460,
+    "one_off": 172
+   },
+   "rotate 5": {
+    "n": 1739,
+    "exact": 1690,
+    "one_off": 44
+   },
+   "rotate 10": {
+    "n": 1739,
+    "exact": 1504,
+    "one_off": 212
+   }
+  }
+ },
+ "rule_points": {
+  "val": [
+   897,
+   39940
+  ],
+  "test": [
+   1094,
+   42628
+  ]
+ },
+ "rule": [
+  {
+   "budget_on_val": 0.01,
+   "val": {
+    "tau": 0.84183877,
+    "own_recovered": 0.6499442586399108,
+    "foreign_leak": 0.010015022533800702
+   },
+   "test": {
+    "tau": 0.84183877,
+    "own_recovered": 0.603290676416819,
+    "foreign_leak": 0.011049075724875668
+   }
+  },
+  {
+   "budget_on_val": 0.02,
+   "val": {
+    "tau": 0.9436312,
+    "own_recovered": 0.7803790412486065,
+    "foreign_leak": 0.020005007511266902
+   },
+   "test": {
+    "tau": 0.9436312,
+    "own_recovered": 0.7879341864716636,
+    "foreign_leak": 0.023177254386788027
+   }
+  },
+  {
+   "budget_on_val": 0.05,
+   "val": {
+    "tau": 0.9897592,
+    "own_recovered": 0.9331103678929766,
+    "foreign_leak": 0.05
+   },
+   "test": {
+    "tau": 0.9897592,
+    "own_recovered": 0.9351005484460695,
+    "foreign_leak": 0.055221919864877546
+   }
+  },
+  {
+   "budget_on_val": 0.1,
+   "val": {
+    "tau": 0.99753,
+    "own_recovered": 0.9866220735785953,
+    "foreign_leak": 0.0999749624436655
+   },
+   "test": {
+    "tau": 0.99753,
+    "own_recovered": 0.9890310786106032,
+    "foreign_leak": 0.10694848456413625
+   }
+  }
+ ],
+ "logistic": {
+  "weights": [
+   -6.739984053063887,
+   -1.832915511951012,
+   0.09081972066577748,
+   0.3405077895216873,
+   -0.2158311386025475
+  ],
+  "auc_test_logistic": 0.9898364602816183,
+  "auc_test_threshold": 0.9843117079881064,
+  "at_budget": [
+   {
+    "budget_on_val": 0.01,
+    "own_recovered_test": 0.7038391224862889,
+    "foreign_leak_test": 0.010673735572862907
+   },
+   {
+    "budget_on_val": 0.02,
+    "own_recovered_test": 0.8583180987202925,
+    "foreign_leak_test": 0.022590785399268086
+   },
+   {
+    "budget_on_val": 0.05,
+    "own_recovered_test": 0.973491773308958,
+    "foreign_leak_test": 0.05383785305433049
+   },
+   {
+    "budget_on_val": 0.1,
+    "own_recovered_test": 0.9981718464351006,
+    "foreign_leak_test": 0.10502486628507085
+   }
+  ]
+ }
+}

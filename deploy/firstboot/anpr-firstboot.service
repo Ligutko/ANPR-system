@@ -1,0 +1,15 @@
+[Unit]
+Description=ANPR first boot: user, SSH key, Tailscale
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=!/var/lib/anpr-firstboot.done
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/anpr-firstboot.sh
+TimeoutStartSec=1800
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,50 @@
+# ANPR stand configuration. Paths are relative to the project folder.
+
+[camera]
+# "0" = first USB camera; "/dev/video0" = explicit device; a folder path = fake camera that cycles images;
+# "http://IP:8080/shot.jpg" = phone camera app (IP Webcam), one fresh picture per request
+source = "0"
+rotate = 0          # 0 / 90 / 180 / 270: turn every frame clockwise (phone held upright gives sideways pictures)
+width = 1280
+height = 720
+frames = 3          # frames taken per trigger; the result is a vote between them
+flush = 5           # frames dropped first so we do not get an old buffered picture
+
+[models]
+detector = "yolo-v9-t-384-license-plate-end2end"
+ocr = "cct-xs-v2-global-model"
+threads = 4         # CPU threads for ONNX Runtime (Zero 2W has 4 cores)
+
+[trigger]
+mode = "enter"      # "enter" = press Enter in the console; "web" = button on the status page; "gpio" = board button; "interval" = every N seconds
+gpio_chip = "/dev/gpiochip0"
+gpio_line = 0       # set on the board after finding which line the button uses
+interval_s = 3.0
+auto_s = 0.0        # mode "web": also take a picture by itself every N seconds (0 = only on the page button)
+
+[signal]
+mode = "console"    # "console" = big text in the terminal; "led" = the board's own green LED; "gpio" = external LEDs on pins
+led_path = "/sys/class/leds/green_led"   # mode "led": steady = allowed, fast blink = denied, 3 slow blinks = unreadable
+gpio_chip = "/dev/gpiochip0"
+green_line = 0
+red_line = 0
+yellow_line = 0
+hold_s = 5.0        # how long the LED stays on (steady light = allowed)
+deny_s = 10.0       # how long the LED blinks for a denied plate (led mode)
+quiet_unreadable = false   # led mode: true = no light for "no plate in the picture" (use with auto_s)
+
+[web]
+# Status page with a "take a picture" button. No password: on the board bind it to the Tailscale address
+# (set host in config.local.toml), never to 0.0.0.0 on a shared LAN.
+enabled = false
+host = "127.0.0.1"
+port = 8088
+
+[match]
+max_distance = 1    # one wrong character still matches a listed plate (only if exactly one candidate)
+
+[data]
+allowed_csv = "data/allowed.csv"
+db = "data/anpr.db"
+photos_dir = "data/photos"
+save_photos = "red_yellow"   # "none" | "denied" | "red_yellow" (denied + unreadable) | "all"

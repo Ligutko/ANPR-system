@@ -1,0 +1,19 @@
+[Unit]
+Description=ANPR barrier stand
+After=network-online.target tailscaled.service
+Wants=network-online.target tailscaled.service
+
+[Service]
+User=anpr
+WorkingDirectory=/opt/anpr
+# The service needs a non-interactive trigger: set [trigger] mode = "web" (page button, optional auto_s), "gpio" or "interval".
+# The board settings (camera address, modes, status page host) live in /opt/anpr/config.local.toml.
+ExecStart=/opt/anpr/.venv/bin/python -m anpr run
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+Environment=OMP_NUM_THREADS=4
+Nice=-5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,82 @@
+{
+ "tau": 0.9819127,
+ "results": {
+  "yolo-v9-t-384": {
+   "by_scale": {
+    "1.0": {
+     "boxes": 2357,
+     "found": 2112,
+     "with_text": 237,
+     "text_found": 232,
+     "raw_exact": 218,
+     "norm_exact": 218,
+     "tolerance": 231,
+     "gated": 229,
+     "found_05x": 0
+    },
+    "0.5": {
+     "boxes": 2357,
+     "found": 1686,
+     "with_text": 237,
+     "text_found": 201,
+     "raw_exact": 181,
+     "norm_exact": 181,
+     "tolerance": 191,
+     "gated": 191,
+     "found_05x": 0
+    },
+    "0.33": {
+     "boxes": 2357,
+     "found": 1033,
+     "with_text": 237,
+     "text_found": 131,
+     "raw_exact": 111,
+     "norm_exact": 111,
+     "tolerance": 124,
+     "gated": 123,
+     "found_05x": 0
+    }
+   },
+   "ms_per_frame": 12.954670968284583
+  },
+  "yolo-v9-t-640": {
+   "by_scale": {
+    "1.0": {
+     "boxes": 2357,
+     "found": 2109,
+     "with_text": 237,
+     "text_found": 234,
+     "raw_exact": 224,
+     "norm_exact": 224,
+     "tolerance": 233,
+     "gated": 233,
+     "found_05x": 0
+    },
+    "0.5": {
+     "boxes": 2357,
+     "found": 1823,
+     "with_text": 237,
+     "text_found": 210,
+     "raw_exact": 191,
+     "norm_exact": 191,
+     "tolerance": 200,
+     "gated": 200,
+     "found_05x": 0
+    },
+    "0.33": {
+     "boxes": 2357,
+     "found": 1481,
+     "with_text": 237,
+     "text_found": 185,
+     "raw_exact": 146,
+     "norm_exact": 146,
+     "tolerance": 168,
+     "gated": 167,
+     "found_05x": 0
+    }
+   },
+   "ms_per_frame": 29.345058048106928
+  }
+ },
+ "images": 2162
+}

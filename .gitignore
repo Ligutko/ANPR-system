@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/anpr.db
+data/photos/
+report.txt
+selfcheck_frame.jpg
+samples/ua_benchmark/*.jpeg
+samples/nomeroff/
+models/cache/
+dist/
+.env
+data_public/
+.venv-train/
+thesis/finetune/runs*/
+
+# --- private: stays on this PC, never in the public repository ---
+# operations notes (network addresses, accounts, the friend's board), agent instructions
+VAULT/
+REMOTE_SETUP.md
+FRIEND_SETUP_UK.md
+CLAUDE.md
+# photos with real plates
+samples/demo/
+samples/selfcheck/*.jpg
+# thesis drafts: text and builds stay local until the thesis is submitted
+thesis/thesis_text*.md
+thesis/refs_draft.md
+thesis/*.docx
+thesis/*.pdf
+thesis/png_v*/
+thesis/метадані_для_подачі*.txt
+thesis/finetune/label_check.png
+thesis/finetune/train_log.txt
+thesis/NOTES.md
